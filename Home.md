@@ -1,1 +1,1 @@
-Welcome to the traymond wiki!
+# 如何使用 Traymond 增强版
